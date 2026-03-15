@@ -3,10 +3,13 @@
   "version": "1.0.0",
   "description": "NES-style card game prototype - © 1988 NESCOM INC",
   "scripts": {
-    "start": "npx serve . -l 8080",
+    "start": "node server.js",
     "dev": "npx live-server --port=8080 --no-browser"
   },
   "keywords": ["phaser", "nes", "retro", "card-game"],
   "license": "UNLICENSED",
-  "private": true
+  "private": true,
+  "dependencies": {
+    "express": "^4.21.0"
+  }
 }
